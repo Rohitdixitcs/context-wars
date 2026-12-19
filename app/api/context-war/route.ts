@@ -1,8 +1,5 @@
 import { NextResponse } from "next/server";
 import { InputError, decide, normalizeInput } from "../../../lib/engine";
-
-export const dynamic = "force-dynamic";
-
 export async function POST(req: Request) {
   let body: unknown;
   try {
